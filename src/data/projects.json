@@ -1,0 +1,194 @@
+[
+  {
+    "id": "multi-agent-wealth-management",
+    "title": "Multi-Agent Wealth Management & Personalized Investment Advisory Platform",
+    "shortTitle": "Multi-Agent Wealth Advisory",
+    "organization": "Geojit Financial Services Ltd.",
+    "client": null,
+    "domain": "FinTech / Wealth Management",
+    "timeline": "Jan 2026 – July 2026",
+    "duration": "7 Months",
+    "featured": true,
+    "badge": "Supervisor Multi-Agent AI",
+    "category": "Agentic AI",
+    "summary": "An enterprise AI-powered wealth management platform designed to empower financial advisors and relationship managers with autonomous portfolio analysis, customer risk profiling, financial research, and personalized investment insights.",
+    "businessProblem": "Financial advisors and relationship managers at Geojit manage diverse client portfolios with complex asset allocations, shifting market dynamics, and regulatory compliance standards. Manually synthesizing customer transaction histories, analyzing portfolio variance against risk profiles, and cross-referencing internal research whitepapers required hours per client. The firm needed an automated, context-grounded AI system that could accelerate analysis while guaranteeing strict regulatory compliance and mandatory advisor oversight before any insight was shared.",
+    "solution": "Architected an autonomous supervisor-based multi-agent architecture using LangGraph. The Supervisor agent receives advisor prompts, formulates execution plans, and dispatches analytical tasks to specialized sub-agents (Portfolio Analysis, Financial Research, and Customer Profiling). Internal research documents are vectorized in ChromaDB using Sentence Transformers and queried via LangChain RAG pipelines. Crucially, a deterministic Human-in-the-Loop (HITL) gate was built into the LangGraph state machine, halting execution for authorized advisor review and sign-off before recommendations are finalized.",
+    "architecture": {
+      "pattern": "LangGraph Supervisor-Worker Multi-Agent State Machine",
+      "flow": [
+        { "step": "1. Query Ingestion", "detail": "Advisor submits a portfolio review request via FastAPI endpoint." },
+        { "step": "2. Supervisor Decomposition", "detail": "Supervisor Agent evaluates query intent and decomposes tasks across specialized worker agents." },
+        { "step": "3. Specialized Agent Execution", "detail": "Portfolio Agent runs Pandas quantitative analysis; Profiling Agent queries customer risk data; Research Agent executes RAG over internal whitepapers in ChromaDB." },
+        { "step": "4. Synthesis & Grounding", "detail": "Supervisor aggregates intermediate agent states and generates structured investment insights using GPT-4o." },
+        { "step": "5. Human-in-the-Loop Checkpoint", "detail": "Graph execution interrupts at an advisor review checkpoint; insights require explicit advisor authorization before delivery." }
+      ],
+      "infrastructure": "Containerized microservices running on AWS EC2 with S3 artifact storage, PostgreSQL for persistent state and audit trails, and Docker container orchestration."
+    },
+    "technologies": [
+      "Python",
+      "LangGraph",
+      "LangChain",
+      "GPT-4o",
+      "FastAPI",
+      "RAG",
+      "ChromaDB",
+      "Sentence Transformers",
+      "PostgreSQL",
+      "Pandas",
+      "AWS EC2",
+      "S3",
+      "Docker",
+      "Git"
+    ],
+    "myContribution": [
+      "Designed and developed multi-agent workflows using LangGraph to coordinate financial research, portfolio analysis, and customer profiling tasks.",
+      "Implemented specialized AI agents to retrieve financial information, analyze portfolio data, and generate contextual investment insights.",
+      "Developed RAG pipelines using LangChain, embedding models, and vector databases to retrieve relevant financial documents and internal knowledge.",
+      "Integrated LLMs with financial data sources to generate portfolio summaries, market research insights, and advisor-support responses.",
+      "Developed FastAPI endpoints to integrate agent workflows with internal wealth management applications and backend services.",
+      "Implemented prompt templates, structured outputs, and validation mechanisms to improve the relevance and consistency of AI-generated responses.",
+      "Integrated human-in-the-loop approval workflows to ensure investment-related insights were reviewed by authorized financial advisors.",
+      "Performed workflow testing, prompt evaluation, debugging, and optimization to improve agent coordination and response quality."
+    ],
+    "resultsAndValue": [
+      "Implemented a multi-agent architecture to organize wealth management tasks into specialized, coordinated workflows.",
+      "Improved access to internal financial knowledge through semantic retrieval and context-aware AI responses.",
+      "Established advisor-review checkpoints for responsible use of AI-generated investment insights."
+    ],
+    "keyMetrics": [
+      { "label": "Architecture Pattern", "value": "LangGraph Supervisor" },
+      { "label": "Compliance Gate", "value": "Human-in-the-Loop (HITL)" },
+      { "label": "Vector Retrieval", "value": "ChromaDB + Sentence Transformers" },
+      { "label": "LLM Engine", "value": "GPT-4o with Structured Outputs" }
+    ]
+  },
+  {
+    "id": "virtual-healthcare-assistant",
+    "title": "Intelligent Patient Engagement & Virtual Healthcare Assistant Platform",
+    "shortTitle": "Healthcare RAG Assistant",
+    "organization": "Marax Technologies Private Ltd",
+    "client": "Cerner PharmNet",
+    "domain": "Digital Healthcare",
+    "timeline": "May 2024 – December 2025",
+    "duration": "1 Year 8 Months",
+    "featured": true,
+    "badge": "Enterprise RAG & Clinical Grounding",
+    "category": "RAG Systems",
+    "summary": "A clinical-grade Retrieval-Augmented Generation (RAG) platform delivering context-grounded medical guidance, patient education resources, and drug information from verified clinical repositories with automated escalation protocols.",
+    "businessProblem": "Patients and healthcare support staff faced substantial friction navigating lengthy medical PDFs, dosage guidelines, pharmacy handbooks, and patient education repositories. Traditional keyword search frequently missed nuanced clinical context, while ungrounded generative models posed unacceptable hallucination risks in high-stakes healthcare scenarios.",
+    "solution": "Built an end-to-end RAG architecture that pre-processes and chunks approved clinical documentation, generates dense vector representations using Sentence Transformers, and indexes them in ChromaDB. Designed contextual prompt engineering pipelines that bind LLM responses strictly to retrieved clinical citations. Implemented rigorous response validation and automated clinical escalation triggers routing sensitive medication and clinical questions directly to licensed healthcare professionals.",
+    "architecture": {
+      "pattern": "Multi-Stage Document Ingestion & Grounded Clinical RAG Pipeline",
+      "flow": [
+        { "step": "1. Document Ingestion", "detail": "Automated Python pipeline extracts text from approved medical PDFs, cleans clinical data, and tags chunks with metadata." },
+        { "step": "2. Dense Vector Indexing", "detail": "Sentence Transformers generate semantic embeddings stored in ChromaDB collections segmented by clinical domain." },
+        { "step": "3. Contextual Query Retrieval", "detail": "Patient and staff queries trigger similarity search, retrieving top-k verified clinical passages." },
+        { "step": "4. Grounded Synthesis", "detail": "GPT-4 synthesizes natural language answers constrained strictly to retrieved context, preventing unsupported claims." },
+        { "step": "5. Escalation Gateway", "detail": "Automated guardrails inspect output; high-risk medication inquiries trigger immediate escalation to clinical staff." }
+      ],
+      "infrastructure": "FastAPI services deployed on AWS EC2 with document storage on AWS S3, relational metadata in PostgreSQL, and containerization via Docker."
+    },
+    "technologies": [
+      "Python",
+      "LangChain",
+      "RAG",
+      "GPT-4",
+      "Hugging Face",
+      "Sentence Transformers",
+      "ChromaDB",
+      "FastAPI",
+      "PostgreSQL",
+      "Pandas",
+      "AWS S3",
+      "EC2",
+      "Docker",
+      "Git"
+    ],
+    "myContribution": [
+      "Developed RAG-based conversational workflows to retrieve relevant healthcare information from approved documents and knowledge repositories.",
+      "Implemented document ingestion pipelines involving PDF processing, text extraction, data cleaning, chunking, and metadata management.",
+      "Generated semantic embeddings using embedding models and stored vector representations in ChromaDB for efficient similarity-based retrieval.",
+      "Integrated LLMs with retrieved healthcare context to generate relevant responses for patient engagement and virtual assistant interactions.",
+      "Developed FastAPI services to expose retrieval and conversational capabilities to internal healthcare applications.",
+      "Implemented prompt engineering techniques and contextual retrieval strategies to improve response relevance and reduce unsupported answers.",
+      "Integrated response validation and escalation workflows to direct sensitive medication-related and clinical questions to authorized healthcare professionals.",
+      "Performed retrieval testing, response evaluation, debugging, and optimization to improve the accuracy and consistency of the RAG application."
+    ],
+    "resultsAndValue": [
+      "Established an end-to-end RAG pipeline for retrieving contextual healthcare information from approved knowledge sources.",
+      "Improved accessibility of healthcare information through conversational search and semantic retrieval.",
+      "Implemented validation and escalation mechanisms for sensitive healthcare-related queries."
+    ],
+    "keyMetrics": [
+      { "label": "Pipeline Type", "value": "End-to-End Clinical RAG" },
+      { "label": "Embedding Model", "value": "Sentence Transformers" },
+      { "label": "Vector Store", "value": "ChromaDB (Isolated Collections)" },
+      { "label": "Safety Mechanism", "value": "Clinician Escalation Webhooks" }
+    ]
+  },
+  {
+    "id": "intelligent-product-discovery",
+    "title": "Intelligent Product Discovery & Recommendation Platform",
+    "shortTitle": "Retail Product Discovery",
+    "organization": "Marax Technologies Private Ltd",
+    "client": "Target",
+    "domain": "E-commerce / Retail AI",
+    "timeline": "July 2022 – April 2024",
+    "duration": "1 Year 10 Months",
+    "featured": true,
+    "badge": "NLP & Recommendation ML",
+    "category": "NLP & Machine Learning",
+    "summary": "An intelligent retail discovery and recommendation engine leveraging natural language preprocessing, attribute extraction, and similarity-based product matching to transform catalog search and personalized shopping experiences.",
+    "businessProblem": "Target's vast online retail catalog suffered from query-intent mismatches where customer search phrasing differed from structured catalog product titles. Standard lexical search returned empty or irrelevant results for conversational and attribute-dense queries, leading to lost conversion opportunities.",
+    "solution": "Developed a machine learning and NLP-based product discovery solution in Python. Built text preprocessing and attribute extraction pipelines to parse complex customer queries, paired with TF-IDF vectorization and Cosine Similarity matching against catalog attributes. Combined content-based similarity with user browsing interaction history to generate personalized recommendations served via high-performance FastAPI microservices.",
+    "architecture": {
+      "pattern": "Hybrid NLP Query Understanding & Similarity Recommendation Pipeline",
+      "flow": [
+        { "step": "1. Catalog Ingestion & Preprocessing", "detail": "Pandas and NumPy process high-volume product catalogs, customer interaction records, and item attributes." },
+        { "step": "2. NLP Text Processing", "detail": "Tokenization, stopword removal, and attribute extraction standardize customer queries and product descriptions." },
+        { "step": "3. Vector Matching", "detail": "TF-IDF matrix construction and Cosine Similarity computations identify semantic product matches." },
+        { "step": "4. Recommendation Ranking", "detail": "Composite ranking algorithm combines similarity scores with user browsing patterns and category preferences." },
+        { "step": "5. API Delivery", "detail": "FastAPI endpoints serve recommendations to Target's e-commerce frontend with sub-second response times." }
+      ],
+      "infrastructure": "Python ML services with PostgreSQL and MySQL database backends, evaluated iteratively in Jupyter Notebook and tracked via Git."
+    },
+    "technologies": [
+      "Python",
+      "SQL",
+      "Pandas",
+      "NumPy",
+      "Scikit-learn",
+      "NLP",
+      "TF-IDF",
+      "Cosine Similarity",
+      "FastAPI",
+      "REST APIs",
+      "PostgreSQL",
+      "MySQL",
+      "Jupyter Notebook",
+      "Git"
+    ],
+    "myContribution": [
+      "Developed Python-based AI workflows to support intelligent product discovery and personalized recommendation capabilities.",
+      "Processed product catalog data, customer interaction records, and product attributes using Pandas and NumPy.",
+      "Implemented NLP-based text preprocessing techniques to understand customer search queries and product descriptions.",
+      "Developed similarity-based product matching using TF-IDF and cosine similarity to identify relevant products.",
+      "Built recommendation logic using product attributes, browsing patterns, and customer preference data.",
+      "Integrated AI components with internal e-commerce applications through REST APIs and backend services.",
+      "Performed data validation, model testing, recommendation evaluation, and debugging to improve product matching quality.",
+      "Collaborated with internal development and testing teams to integrate AI capabilities into product discovery workflows."
+    ],
+    "resultsAndValue": [
+      "Implemented NLP-based product matching to improve the relevance of search results.",
+      "Developed recommendation workflows using product attributes and customer interaction data.",
+      "Integrated AI-powered product discovery components with internal e-commerce application services."
+    ],
+    "keyMetrics": [
+      { "label": "Matching Algorithm", "value": "TF-IDF + Cosine Similarity" },
+      { "label": "Data Processing", "value": "Pandas & NumPy Pipelines" },
+      { "label": "ML Library", "value": "Scikit-learn" },
+      { "label": "Backend Framework", "value": "FastAPI REST Services" }
+    ]
+  }
+]

@@ -1,0 +1,76 @@
+[
+  {
+    "id": "langchain-langgraph-agents",
+    "name": "Multi AI Agent Systems with crewAI & LangGraph",
+    "type": "certification",
+    "issuer": "DeepLearning.AI",
+    "issueDate": "2024",
+    "credentialId": "DLAI-AGNT-2024",
+    "verifyUrl": "https://www.deeplearning.ai",
+    "skills": ["LangGraph", "Multi-Agent Systems", "Supervisor Pattern", "Tool Calling"],
+    "bullet": "Built autonomous supervisor-worker LangGraph pipelines with tool-calling and typed state contracts."
+  },
+  {
+    "id": "deeplearning-rag-applications",
+    "name": "Building Applications with Vector Databases & RAG",
+    "type": "certification",
+    "issuer": "DeepLearning.AI / Chroma",
+    "issueDate": "2024",
+    "credentialId": "DLAI-RAG-2024",
+    "verifyUrl": "https://www.deeplearning.ai",
+    "skills": ["RAG", "ChromaDB", "Vector Embeddings", "Contextual Retrieval"],
+    "bullet": "End-to-end RAG pipelines: semantic chunking, ChromaDB vector search, and hallucination-reduction evaluation."
+  },
+  {
+    "id": "generative-ai-large-language-models",
+    "name": "Generative AI with Large Language Models",
+    "type": "certification",
+    "issuer": "DeepLearning.AI & AWS",
+    "issueDate": "2023",
+    "credentialId": "AWS-DLAI-GENAI-2023",
+    "verifyUrl": "https://www.coursera.org",
+    "skills": ["LLM Architecture", "Prompt Engineering", "Fine-Tuning", "RLHF"],
+    "bullet": "Transformer internals, chain-of-thought prompting, fine-tuning, and BLEU/ROUGE/LLM-as-judge evaluation."
+  },
+  {
+    "id": "aws-cloud-practitioner",
+    "name": "AWS Certified Cloud Infrastructure for AI",
+    "type": "certification",
+    "issuer": "Amazon Web Services",
+    "issueDate": "2023",
+    "credentialId": "AWS-CLD-AI-2023",
+    "verifyUrl": "https://aws.amazon.com/verification",
+    "skills": ["AWS EC2", "AWS S3", "IAM", "Lambda", "CloudWatch"],
+    "bullet": "Containerised FastAPI microservices on EC2, IAM least-privilege scoping, and CloudWatch log alarms."
+  },
+  {
+    "id": "learning-agentic-state-machines",
+    "name": "Autonomous Agentic Architectures: ReAct, Supervisor-Worker & Plan-and-Solve",
+    "type": "learning",
+    "issuer": "AI Systems Research & Continuous Learning",
+    "issueDate": "2024 – Present",
+    "verifyUrl": "https://arxiv.org/abs/2210.03629",
+    "skills": ["ReAct", "Supervisor-Worker", "Planner-Executor", "Agent Orchestration"],
+    "bullet": "Comparative analysis of ReAct vs Planner-Executor topologies; looping reduction and typed shared-state contracts."
+  },
+  {
+    "id": "learning-contextual-grounding",
+    "name": "Contextual Grounding & Compliance Guardrails for Healthcare & FinTech LLMs",
+    "type": "learning",
+    "issuer": "Domain AI Practice Research",
+    "issueDate": "2024 – Present",
+    "verifyUrl": "https://github.com",
+    "skills": ["Compliance Guardrails", "Healthcare AI", "Wealth AI", "Audit Logging"],
+    "bullet": "HIPAA/SEBI-aligned escalation protocols, zero-hallucination boundaries, and full LLM audit-trail logging."
+  },
+  {
+    "id": "learning-vector-embeddings-benchmarking",
+    "name": "Vector Quantization, High-Dimensional Embeddings & Similarity Benchmarking",
+    "type": "learning",
+    "issuer": "Information Retrieval Study Group",
+    "issueDate": "2023 – 2024",
+    "verifyUrl": "https://huggingface.co",
+    "skills": ["Sentence Transformers", "Vector Indexing", "HNSW", "Cosine vs Inner Product"],
+    "bullet": "Benchmarked all-MiniLM, bge-large, e5 models across latency, recall, and HNSW index parameters in ChromaDB/FAISS."
+  }
+]

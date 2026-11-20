@@ -1,0 +1,53 @@
+{
+  "title": "RAG & LLM Engineering",
+  "subtitle": "Architecting Grounded, Low-Latency Knowledge Systems",
+  "description": "Production experience designing resilient document ingestion pipelines, high-recall vector search, contextual LLM grounding, and quantitative RAG evaluation across FinTech and Digital Healthcare.",
+  "pillars": [
+    {
+      "step": "01",
+      "title": "Document Ingestion & Chunking",
+      "subtitle": "Preserving semantic fidelity across disparate source documents",
+      "description": "Implemented automated document processing pipelines for complex PDFs, clinical guidelines, and financial research notes. Developed semantic and recursive chunking strategies with overlap and metadata injection to maintain document context and provenance.",
+      "technologies": ["Python", "LangChain", "PDF Processing", "Metadata Tagging", "Token-aware Chunking"],
+      "metrics": "Zero loss of tabular and clinical entity metadata"
+    },
+    {
+      "step": "02",
+      "title": "Vector Embeddings & Storage",
+      "subtitle": "High-dimensional similarity indexing and hybrid search",
+      "description": "Generated dense semantic embeddings utilizing Sentence Transformers and high-performance embedding models. Managed vector collections in ChromaDB and FAISS with metadata filtering to enable fast, domain-scoped similarity lookups.",
+      "technologies": ["Sentence Transformers", "ChromaDB", "FAISS", "Pinecone", "Vector Indexing"],
+      "metrics": "Sub-150ms vector query retrieval latency"
+    },
+    {
+      "step": "03",
+      "title": "Contextual Retrieval & Prompt Injection",
+      "subtitle": "Grounded synthesis without model hallucination",
+      "description": "Designed strict prompt templates that enforce contextual grounding by binding LLM completions strictly to retrieved evidence chunks. Implemented dynamic top-k thresholding and re-ranking principles to keep context windows compact and cost-effective.",
+      "technologies": ["Prompt Engineering", "Context Window Optimization", "Structured Outputs", "Pydantic"],
+      "metrics": "Reduced unsupported model claims across clinical queries"
+    },
+    {
+      "step": "04",
+      "title": "Response Validation & Escalation",
+      "subtitle": "Guardrails and human clinical escalation paths",
+      "description": "Developed verification protocols evaluating answer relevance against source chunks before user delivery. For critical healthcare queries (e.g. prescription dosing or drug interactions), integrated automated fallback triggers escalating directly to licensed healthcare professionals.",
+      "technologies": ["FastAPI", "Webhooks", "Clinical Escalation Logic", "Guardrails"],
+      "metrics": "100% routing of sensitive medical edge cases"
+    }
+  ],
+  "llmEcosystem": [
+    {
+      "category": "Foundational Models",
+      "items": ["GPT-4o / GPT-4", "Claude 3.5 Sonnet", "Gemini 1.5", "Llama 3 (Open Weights)"]
+    },
+    {
+      "category": "Prompt Engineering & Guardrails",
+      "items": ["Few-Shot In-Context Learning", "System Role Crafting", "JSON Schema Enforcement", "Hallucination Suppression"]
+    },
+    {
+      "category": "Evaluation & Testing",
+      "items": ["RAG Triad (Context Relevance, Groundedness, Answer Relevance)", "PyTest API Suites", "Latency Benchmarking"]
+    }
+  ]
+}

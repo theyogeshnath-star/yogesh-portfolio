@@ -1,0 +1,167 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 88px;
+    color-scheme: light dark;
+  }
+  
+  body {
+    background-color: #FAFAFA;
+    color: #0A0A0A;
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+    overflow-x: hidden;
+  }
+
+  ::selection {
+    background-color: #FACC15;
+    color: #000000;
+  }
+
+  section {
+    scroll-margin-top: 88px;
+  }
+}
+
+/* Custom minimal editorial scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #FAFAFA;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #D4D4D8;
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #FACC15;
+}
+
+/* Clean grid subtle lines */
+.bg-subtle-grid {
+  background-size: 40px 40px;
+  background-image: 
+    linear-gradient(to right, rgba(0, 0, 0, 0.03) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(0, 0, 0, 0.03) 1px, transparent 1px);
+}
+
+.bg-dark-grid {
+  background-size: 40px 40px;
+  background-image: 
+    linear-gradient(to right, rgba(255, 255, 255, 0.04) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(255, 255, 255, 0.04) 1px, transparent 1px);
+}
+
+/* Glass panel light */
+.glass-panel-light {
+  background: rgba(255, 255, 255, 0.85);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid #E4E4E7;
+}
+
+/* Glass panel dark */
+.glass-panel-dark {
+  background: rgba(18, 18, 18, 0.85);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border: 1px solid #27272A;
+}
+
+/* Hairline borders */
+.border-hairline {
+  border: 1px solid #E4E4E7;
+}
+
+.border-hairline-dark {
+  border: 1px solid #27272A;
+}
+
+/* Orbit spins */
+@keyframes orbitSpin {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+@keyframes reverseOrbitSpin {
+  from { transform: rotate(360deg); }
+  to { transform: rotate(0deg); }
+}
+
+.animate-orbit {
+  animation: orbitSpin 35s linear infinite;
+}
+
+.animate-reverse-orbit {
+  animation: reverseOrbitSpin 25s linear infinite;
+}
+
+/* ===== MOTION ARCHITECTURE — Editorial Motion Utilities ===== */
+
+/* Scroll-driven reveal */
+.reveal-up { opacity: 0; transform: translateY(24px); }
+.reveal-up.in-view {
+  opacity: 1;
+  transform: translateY(0);
+  transition: opacity 0.5s ease, transform 0.5s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+/* Animated yellow data-packet line (SVG stroke) */
+@keyframes dataFlow {
+  0%   { stroke-dashoffset: 100; }
+  100% { stroke-dashoffset: 0;   }
+}
+.data-flow-line {
+  stroke-dasharray: 8 16;
+  animation: dataFlow 2s linear infinite;
+}
+
+/* Pulse yellow */
+@keyframes pulseYellow {
+  0%, 100% {
+    opacity: 0.45;
+    filter: drop-shadow(0 0 3px #FACC15);
+  }
+  50% {
+    opacity: 1;
+    filter: drop-shadow(0 0 10px #FACC15);
+  }
+}
+.circuit-pulse-yellow {
+  animation: pulseYellow 3s ease-in-out infinite;
+}
+
+/* Kinetic text shimmer with Electric Yellow */
+@keyframes textShimmerYellow {
+  0%   { background-position: -200% center; }
+  100% { background-position:  200% center; }
+}
+.text-shimmer-yellow {
+  background: linear-gradient(90deg, #0A0A0A 0%, #EAB308 30%, #FACC15 60%, #0A0A0A 100%);
+  background-size: 200% auto;
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  animation: textShimmerYellow 4s linear infinite;
+}
+
+.text-shimmer-light {
+  background: linear-gradient(90deg, #FFFFFF 0%, #FEF08A 30%, #FACC15 60%, #FFFFFF 100%);
+  background-size: 200% auto;
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  animation: textShimmerYellow 4s linear infinite;
+}
+
+/* Clean shadow yellow utility */
+.shadow-glow-yellow {
+  box-shadow: 0 0 25px -4px rgba(250, 204, 21, 0.4);
+}

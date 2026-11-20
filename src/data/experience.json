@@ -1,0 +1,38 @@
+[
+  {
+    "id": "geojit-agentic-ai",
+    "role": "Agentic AI Engineer",
+    "company": "Geojit Financial Services Ltd.",
+    "client": null,
+    "domain": "FinTech / Wealth Management",
+    "period": "Jan 2026 – July 2026",
+    "duration": "7 Months",
+    "badge": "Agentic AI & LangGraph",
+    "shortDescription": "Architected a supervisor-based multi-agent wealth platform using LangGraph to assist financial advisors with automated portfolio analysis and personalized investment insights.",
+    "expandedOverview": "Coordinated specialized autonomous agents for financial research, customer profiling, and portfolio asset allocation. Integrated RAG knowledge pipelines over internal financial whitepapers in ChromaDB with mandatory Human-in-the-Loop advisor verification checkpoints."
+  },
+  {
+    "id": "marax-cerner-rag",
+    "role": "RAG Engineer",
+    "company": "Marax Technologies Private Ltd",
+    "client": "Cerner PharmNet",
+    "domain": "Digital Healthcare",
+    "period": "May 2024 – December 2025",
+    "duration": "1 Year 8 Months",
+    "badge": "Clinical RAG Pipeline",
+    "shortDescription": "Engineered an enterprise RAG-based virtual healthcare assistant delivering context-grounded medical guidance and education from verified clinical repositories.",
+    "expandedOverview": "Built automated document ingestion, chunking, and semantic vector search in ChromaDB using Sentence Transformers. Bound GPT-4 responses strictly to verified medical context, paired with deterministic escalation workflows routing sensitive inquiries to clinicians."
+  },
+  {
+    "id": "marax-target-ai",
+    "role": "AI Engineer",
+    "company": "Marax Technologies Private Ltd",
+    "client": "Target",
+    "domain": "E-commerce / Retail AI",
+    "period": "July 2022 – April 2024",
+    "duration": "1 Year 10 Months",
+    "badge": "NLP & Recommendation ML",
+    "shortDescription": "Developed machine learning and NLP-based product discovery and recommendation workflows to elevate search relevance and customer discovery across retail categories.",
+    "expandedOverview": "Processed high-volume catalog data and customer interaction logs using Pandas and NumPy. Implemented TF-IDF vectorization and Cosine Similarity matching to resolve search query-intent mismatches and deliver personalized recommendation feeds via FastAPI."
+  }
+]

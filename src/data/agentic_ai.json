@@ -1,0 +1,73 @@
+{
+  "title": "Agentic AI & Multi-Agent Orchestration",
+  "subtitle": "Autonomous Collaborations Guided by Human Intent",
+  "description": "Designing production-ready state machines, supervisor-worker topologies, autonomous tool calling, and human-in-the-loop approval systems with LangGraph and Python.",
+  "patterns": [
+    {
+      "name": "Supervisor-Worker Topology",
+      "framework": "LangGraph StateGraph",
+      "tag": "Production Tested at Geojit",
+      "description": "A centralized Supervisor agent evaluates complex user objectives, partitions tasks into granular analytical sub-goals, routes them to domain-specific worker agents, and aggregates intermediate states into a coherent synthesized output.",
+      "features": [
+        "Stateful graph orchestration with typed shared state",
+        "Deterministic conditional edge routing",
+        "Dynamic task delegation based on agent capability"
+      ]
+    },
+    {
+      "name": "Autonomous Tool Calling",
+      "framework": "Function Calling & APIs",
+      "tag": "Extensible Execution",
+      "description": "Empowering agents with specialized tool definitions: querying vector databases (ChromaDB), executing numerical portfolio calculations via Pandas, and retrieving real-time data via FastAPI webhooks.",
+      "features": [
+        "Schema-validated tool parameters using Pydantic",
+        "Error-recovery loops for failed or malformed tool outputs",
+        "Sandboxed execution boundaries for external API interactions"
+      ]
+    },
+    {
+      "name": "Human-in-the-Loop (HITL) Checkpoints",
+      "framework": "LangGraph Interrupts & State Validation",
+      "tag": "Responsible AI & Compliance",
+      "description": "Crucial for high-stakes domains like wealth management and healthcare. The multi-agent graph pauses its execution trajectory at pre-configured checkpoints, surfacing proposed insights to authorized financial advisors or clinicians for explicit review and sign-off.",
+      "features": [
+        "State persistence allowing asynchronous user approval",
+        "Advisor feedback injected back into agent state before finalization",
+        "Complete audit trail of AI recommendations and human decisions"
+      ]
+    },
+    {
+      "name": "ReAct & Planner-Executor Frameworks",
+      "framework": "Reasoning + Acting Loops",
+      "tag": "Structured Problem Solving",
+      "description": "Implementation of iterative thought-action-observation cycles. Agents construct dynamic plans, inspect intermediate tool responses, adjust hypotheses, and retry alternative reasoning branches when initial paths yield insufficient evidence.",
+      "features": [
+        "Traceable chain-of-thought for transparency",
+        "Loop prevention and maximum step constraints",
+        "Context pruning to maintain token economy"
+      ]
+    }
+  ],
+  "agentRoster": [
+    {
+      "agent": "Supervisor Orchestrator",
+      "role": "Mission Planner & Routing",
+      "duty": "Analyzes the high-level financial query, builds execution DAG, and assigns work."
+    },
+    {
+      "agent": "Portfolio Analysis Specialist",
+      "role": "Quantitative Engine",
+      "duty": "Processes customer portfolio distributions, asset class weights, and variance using Pandas."
+    },
+    {
+      "agent": "Financial Research Specialist",
+      "role": "RAG Intelligence",
+      "duty": "Executes vector search over ChromaDB for equity whitepapers, regulatory guidelines, and market trends."
+    },
+    {
+      "agent": "Customer Profiling Specialist",
+      "role": "Risk Modeling",
+      "duty": "Evaluates risk tolerance, investment horizon, and historical behavior to calibrate tone and recommendations."
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 550" width="800" height="550">
+  <defs>
+    <linearGradient id="bg4" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070D1C"/>
+      <stop offset="50%" stop-color="#0E1A33"/>
+      <stop offset="100%" stop-color="#070D1C"/>
+    </linearGradient>
+    <linearGradient id="awsGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FF9900"/>
+      <stop offset="100%" stop-color="#FFC04D"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="550" fill="url(#bg4)" rx="20"/>
+  <rect x="25" y="25" width="750" height="500" fill="none" stroke="#FF9900" stroke-width="2" stroke-opacity="0.4" rx="14" stroke-dasharray="8 6"/>
+  <rect x="40" y="40" width="720" height="470" fill="none" stroke="#38BDF8" stroke-width="1" stroke-opacity="0.2" rx="10"/>
+  
+  <text x="400" y="110" font-family="'Inter', sans-serif" font-size="28" font-weight="bold" fill="url(#awsGrad)" text-anchor="middle" letter-spacing="2">AMAZON WEB SERVICES</text>
+  <text x="400" y="145" font-family="'Inter', sans-serif" font-size="14" font-weight="500" fill="#94A3B8" text-anchor="middle" letter-spacing="3">AWS CLOUD INFRASTRUCTURE FOR AI</text>
+  
+  <circle cx="400" cy="210" r="36" fill="#0E2342" stroke="#FF9900" stroke-width="2"/>
+  <text x="400" y="222" font-family="'Inter', sans-serif" font-size="32" font-weight="bold" fill="#FF9900" text-anchor="middle">☁️</text>
+
+  <text x="400" y="285" font-family="'Inter', sans-serif" font-size="14" fill="#94A3B8" text-anchor="middle">This is to certify that</text>
+  <text x="400" y="325" font-family="Georgia, serif" font-size="36" font-weight="bold" fill="#F8FAFC" text-anchor="middle">YOGESH NATH S.</text>
+  <text x="400" y="360" font-family="'Inter', sans-serif" font-size="15" fill="#94A3B8" text-anchor="middle">has demonstrated professional competency in</text>
+  <text x="400" y="395" font-family="'Inter', sans-serif" font-size="20" font-weight="bold" fill="#FFC04D" text-anchor="middle">AWS Cloud Infrastructure &amp; AI Microservices</text>
+  
+  <line x1="200" y1="435" x2="600" y2="435" stroke="#1E293B" stroke-width="1"/>
+  <text x="220" y="465" font-family="'JetBrains Mono', monospace" font-size="11" fill="#64748B">Credential ID: AWS-CLD-AI-2023</text>
+  <text x="580" y="465" font-family="'JetBrains Mono', monospace" font-size="11" fill="#64748B" text-anchor="end">Issued: 2023 • Verified</text>
+</svg>

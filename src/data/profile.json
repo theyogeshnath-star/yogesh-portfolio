@@ -1,0 +1,29 @@
+{
+  "name": "Yogesh Nath S.",
+  "shortName": "Yogesh Nath",
+  "role": "Agentic AI Engineer",
+  "subtitles": [
+    "Agentic AI Engineer",
+    "Generative AI Developer",
+    "RAG Systems Engineer",
+    "LLM Application Developer"
+  ],
+  "location": "Chennai, India",
+  "email": "theyogeshnath@gmail.com",
+  "phone": "+91 7904923458",
+  "linkedin": "https://www.linkedin.com/in/yogesh-nath-s-480562450/",
+  "github": "https://github.com",
+  "avatar": "assets/profile/yogesh-nath.jpg",
+  "resumeUrl": "resume.html",
+  "availability": "Open to Agentic AI & RAG Engineering Roles",
+  "experienceYears": "4y 1m",
+  "domainsCount": 3,
+  "summary": "Agentic AI Engineer with 4 years and 1 month of experience in developing AI-powered applications across FinTech, Wealth Management, Digital Healthcare, and E-commerce domains. Experienced in building multi-agent systems, Retrieval-Augmented Generation (RAG) applications, LLM-powered virtual healthcare assistants, and intelligent product recommendation platforms. Skilled in Python, LangGraph, LangChain, LLM integration, prompt engineering, vector databases, semantic search, NLP, and machine learning. Hands-on experience in designing AI workflows, integrating enterprise data sources, developing REST APIs, and implementing scalable AI solutions. Knowledge of AWS cloud services, Docker, CI/CD practices, and human-in-the-loop workflows for responsible AI application development.",
+  "philosophy": "Human at the centre of intelligent agent orchestration",
+  "stats": [
+    { "label": "Total Experience", "value": "4y 1m", "description": "Hands-on AI Engineering across production domains" },
+    { "label": "Specialized Domains", "value": "3", "description": "FinTech / Wealth, Digital Healthcare, E-Commerce" },
+    { "label": "Architecture Focus", "value": "RAG", "description": "Contextual retrieval, vector search & grounding" },
+    { "label": "Orchestration", "value": "Agents", "description": "LangGraph multi-agent & human-in-the-loop" }
+  ]
+}

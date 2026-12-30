@@ -7,43 +7,35 @@ export default {
   theme: {
     extend: {
       colors: {
-        obsidian: {
-          950: '#0A0A0A',
-          900: '#121212',
-          850: '#171717',
-          800: '#202020',
-          700: '#27272A',
-          600: '#3F3F46',
+        paper: {
+          DEFAULT: '#F8F7F4',
+          surface: '#FFFFFF',
+          muted: '#F0EEE9',
+          line: '#E2DFD7',
         },
-        yellow: {
-          DEFAULT: '#FACC15',
-          accent: '#FACC15',
-          warm: '#EAB308',
-          tint: '#FEF08A',
-          glow: 'rgba(250, 204, 21, 0.4)',
+        ink: {
+          DEFAULT: '#0E1015',
+          secondary: '#3D424D',
+          muted: '#6B7280',
+          inverse: '#F8F7F4',
         },
-        canvas: {
-          DEFAULT: '#FAFAFA',
-          pure: '#FFFFFF',
-          subtle: '#F4F4F5',
-          border: '#E4E4E7',
-        }
+        charcoal: {
+          DEFAULT: '#111318',
+          surface: '#191C24',
+          border: '#272C37',
+        },
+        amber: {
+          signal: '#D97706',
+          bright: '#F59E0B',
+          soft: '#FEF3C7',
+        },
       },
       fontFamily: {
-        sans: ['Inter', 'system-ui', '-apple-system', 'sans-serif'],
-        mono: ['JetBrains Mono', 'ui-monospace', 'monospace'],
-        display: ['Outfit', 'Inter', 'sans-serif'],
+        sans: ['"Plus Jakarta Sans"', 'system-ui', '-apple-system', 'sans-serif'],
+        serif: ['"Newsreader"', 'Georgia', 'serif'],
+        mono: ['"JetBrains Mono"', 'ui-monospace', 'monospace'],
       },
-      boxShadow: {
-        'glow-yellow': '0 0 25px -4px rgba(250, 204, 21, 0.35)',
-        'glow-card': '0 10px 30px -10px rgba(0, 0, 0, 0.08), 0 0 1px 1px rgba(0, 0, 0, 0.04)',
-        'glow-dark-card': '0 12px 35px -10px rgba(0, 0, 0, 0.9), 0 0 1px 1px rgba(250, 204, 21, 0.2)',
-      },
-      animation: {
-        'spin-slow': 'spin 28s linear infinite',
-        'pulse-subtle': 'pulse 3s cubic-bezier(0.4, 0, 0.6, 1) infinite',
-      }
     },
   },
   plugins: [],
-}
+};

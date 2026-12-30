@@ -1,5 +1,34 @@
 [
   {
+    "id": "adhiran-ai-engineer",
+    "role": "AI Engineer",
+    "company": "Adhiran Infotech",
+    "client": null,
+    "domain": "Enterprise AI & Compliance",
+    "period": "December 2026 – Present",
+    "duration": "Current",
+    "badge": "Current Role",
+    "shortDescription": "Designing and hardening production agentic AI workflows, LLM integrations, legal and compliance guardrails, PII/PHI masking pipelines, and audit logging systems.",
+    "expandedOverview": "Focused on enterprise AI reliability engineering across agentic workflow orchestration, structured prompt/response validation, PII/PHI redaction before model invocation, tamper-evident audit logging, systematic workflow testing, debugging, and reliability improvements.",
+    "highlights": [
+      "Architecting and maintaining agentic AI workflows and enterprise LLM integrations.",
+      "Implementing legal and compliance guardrails to enforce policy boundaries on model outputs.",
+      "Building PII/PHI masking and redaction safeguards across AI request/response pipelines.",
+      "Establishing structured audit logging, workflow testing, debugging, and reliability engineering practices."
+    ],
+    "technologies": [
+      "Python",
+      "Agentic AI Workflows",
+      "LLM Integration",
+      "Compliance Guardrails",
+      "PII/PHI Masking",
+      "Audit Logging",
+      "Workflow Testing",
+      "Reliability Engineering"
+    ],
+    "confidentialityNote": "Confidential employer details, proprietary source code, customer data, and internal screenshots are intentionally excluded."
+  },
+  {
     "id": "geojit-agentic-ai",
     "role": "Agentic AI Engineer",
     "company": "Geojit Financial Services Ltd.",
@@ -7,9 +36,29 @@
     "domain": "FinTech / Wealth Management",
     "period": "Jan 2026 – July 2026",
     "duration": "7 Months",
-    "badge": "Agentic AI & LangGraph",
-    "shortDescription": "Architected a supervisor-based multi-agent wealth platform using LangGraph to assist financial advisors with automated portfolio analysis and personalized investment insights.",
-    "expandedOverview": "Coordinated specialized autonomous agents for financial research, customer profiling, and portfolio asset allocation. Integrated RAG knowledge pipelines over internal financial whitepapers in ChromaDB with mandatory Human-in-the-Loop advisor verification checkpoints."
+    "badge": "Multi-Agent & HITL",
+    "shortDescription": "Architected a supervisor-based multi-agent wealth management platform using LangGraph to assist financial advisors with portfolio analysis and personalized investment insights.",
+    "expandedOverview": "Coordinated specialized agents for financial research, customer profiling, and portfolio analysis. Integrated RAG knowledge pipelines over internal financial whitepapers in ChromaDB with mandatory Human-in-the-Loop advisor verification checkpoints.",
+    "highlights": [
+      "Designed supervisor-worker multi-agent workflows in LangGraph coordinating research, portfolio analysis, and profiling.",
+      "Integrated RAG pipelines using LangChain, Sentence Transformers, and ChromaDB over internal financial documents.",
+      "Exposed agent workflows through FastAPI microservices with PostgreSQL state persistence.",
+      "Implemented mandatory Human-in-the-Loop approval checkpoints for advisor-reviewed investment insights."
+    ],
+    "technologies": [
+      "Python",
+      "LangGraph",
+      "LangChain",
+      "GPT-4o",
+      "FastAPI",
+      "ChromaDB",
+      "Sentence Transformers",
+      "PostgreSQL",
+      "Pandas",
+      "AWS EC2",
+      "S3",
+      "Docker"
+    ]
   },
   {
     "id": "marax-cerner-rag",
@@ -21,7 +70,27 @@
     "duration": "1 Year 8 Months",
     "badge": "Clinical RAG Pipeline",
     "shortDescription": "Engineered an enterprise RAG-based virtual healthcare assistant delivering context-grounded medical guidance and education from verified clinical repositories.",
-    "expandedOverview": "Built automated document ingestion, chunking, and semantic vector search in ChromaDB using Sentence Transformers. Bound GPT-4 responses strictly to verified medical context, paired with deterministic escalation workflows routing sensitive inquiries to clinicians."
+    "expandedOverview": "Built automated document ingestion, chunking, and semantic vector search in ChromaDB using Sentence Transformers. Bound GPT-4 responses strictly to verified medical context, paired with deterministic escalation workflows routing sensitive inquiries to clinicians.",
+    "highlights": [
+      "Built PDF ingestion, cleaning, chunking, and metadata-tagged indexing pipelines for clinical repositories.",
+      "Generated semantic embeddings with Sentence Transformers and indexed collections in ChromaDB.",
+      "Constrained GPT-4 synthesis strictly to retrieved clinical context to reduce unsupported responses.",
+      "Implemented response validation and escalation workflows routing sensitive medication inquiries to healthcare professionals."
+    ],
+    "technologies": [
+      "Python",
+      "LangChain",
+      "GPT-4",
+      "Hugging Face",
+      "Sentence Transformers",
+      "ChromaDB",
+      "FastAPI",
+      "PostgreSQL",
+      "Pandas",
+      "AWS S3",
+      "EC2",
+      "Docker"
+    ]
   },
   {
     "id": "marax-target-ai",
@@ -33,6 +102,25 @@
     "duration": "1 Year 10 Months",
     "badge": "NLP & Recommendation ML",
     "shortDescription": "Developed machine learning and NLP-based product discovery and recommendation workflows to elevate search relevance and customer discovery across retail categories.",
-    "expandedOverview": "Processed high-volume catalog data and customer interaction logs using Pandas and NumPy. Implemented TF-IDF vectorization and Cosine Similarity matching to resolve search query-intent mismatches and deliver personalized recommendation feeds via FastAPI."
+    "expandedOverview": "Processed high-volume catalog data and customer interaction logs using Pandas and NumPy. Implemented TF-IDF vectorization and Cosine Similarity matching to resolve search query-intent mismatches and deliver personalized recommendation feeds via FastAPI.",
+    "highlights": [
+      "Processed product catalog attributes and customer interaction logs using Pandas and NumPy.",
+      "Implemented NLP preprocessing and attribute extraction to map customer search queries to catalog descriptions.",
+      "Built similarity-based product matching using TF-IDF and Cosine Similarity.",
+      "Integrated recommendation logic into e-commerce applications via FastAPI REST APIs."
+    ],
+    "technologies": [
+      "Python",
+      "SQL",
+      "Pandas",
+      "NumPy",
+      "Scikit-learn",
+      "NLP",
+      "TF-IDF",
+      "Cosine Similarity",
+      "FastAPI",
+      "PostgreSQL",
+      "MySQL"
+    ]
   }
 ]

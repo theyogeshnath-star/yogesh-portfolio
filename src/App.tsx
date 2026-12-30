@@ -1,104 +1,88 @@
-import React, { useState, useEffect } from 'react';
-import { AnimatePresence, motion } from 'framer-motion';
-import { Preloader } from './components/Preloader';
-import { NeuralCanvas } from './components/NeuralCanvas';
+import { useEffect, useState } from 'react';
+import { MotionConfig } from 'framer-motion';
 import { Navbar } from './components/Navbar';
 import { Hero } from './components/Hero';
-import { AiSystemMap } from './components/AiSystemMap';
-import { AboutSection } from './components/AboutSection';
+import { SelectedProjectsSection } from './components/SelectedProjectsSection';
 import { ExperienceSection } from './components/ExperienceSection';
-import { ProjectsSection } from './components/ProjectsSection';
-import { RagSection } from './components/RagSection';
-import { AgenticSection } from './components/AgenticSection';
-import { CertificationsSection } from './components/CertificationsSection';
-import { TechStackSection } from './components/TechStackSection';
-import { EducationSection } from './components/EducationSection';
+import { ArchitectureShowcaseSection } from './components/ArchitectureShowcaseSection';
+import { ExpertiseSection } from './components/ExpertiseSection';
 import { ContactSection } from './components/ContactSection';
-import { Footer } from './components/Footer';
+import { CaseStudyPage } from './components/CaseStudyPage';
+import { ALL_CASE_STUDIES } from './data/caseStudies';
+
+function getSlugFromHash(): string | null {
+  const hash = window.location.hash;
+  if (hash.startsWith('#/case-study/')) {
+    return hash.replace('#/case-study/', '').trim() || null;
+  }
+  return null;
+}
 
 export function App() {
-  const [introComplete, setIntroComplete] = useState(false);
-  const [activeSection, setActiveSection] = useState<string>('top');
+  const [activeSlug, setActiveSlug] = useState<string | null>(() => getSlugFromHash());
 
-  const handleNavigate = (sectionId: string) => {
-    setActiveSection(sectionId);
-    const element = document.getElementById(sectionId);
-    if (element) {
-      element.scrollIntoView({ behavior: 'smooth', block: 'start' });
+  useEffect(() => {
+    const onHashChange = () => {
+      const slug = getSlugFromHash();
+      setActiveSlug(slug);
+      if (slug) window.scrollTo({ top: 0, behavior: 'auto' });
+    };
+    window.addEventListener('hashchange', onHashChange);
+    return () => window.removeEventListener('hashchange', onHashChange);
+  }, []);
+
+  const handleOpenStudy = (slug: string) => {
+    window.location.hash = `#/case-study/${slug}`;
+    setActiveSlug(slug);
+    window.scrollTo({ top: 0, behavior: 'auto' });
+  };
+
+  const handleNavigateHome = (sectionId?: string) => {
+    const goScroll = () => {
+      if (!sectionId || sectionId === 'top') {
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+        return;
+      }
+      const el = document.getElementById(sectionId);
+      if (el) el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    };
+
+    if (activeSlug) {
+      window.location.hash = sectionId && sectionId !== 'top' ? `#${sectionId}` : '#/';
+      setActiveSlug(null);
+      setTimeout(goScroll, 60);
+    } else {
+      goScroll();
     }
   };
 
-  useEffect(() => {
-    if (!introComplete) return;
-    const sectionIds = [
-      'top', 'system-map', 'about', 'experience', 'projects',
-      'rag', 'agents', 'certifications', 'skills', 'education', 'contact',
-    ];
-    const observer = new IntersectionObserver(
-      (entries) => {
-        entries.forEach((entry) => {
-          if (entry.isIntersecting) setActiveSection(entry.target.id);
-        });
-      },
-      { rootMargin: '-25% 0px -55% 0px', threshold: 0.1 }
-    );
-    if (window.location.hash) {
-      const targetHash = window.location.hash.replace('#', '');
-      const el = document.getElementById(targetHash);
-      if (el) {
-        setTimeout(() => {
-          el.scrollIntoView({ behavior: 'smooth', block: 'start' });
-          setActiveSection(targetHash);
-        }, 300);
-      }
-    }
-    sectionIds.forEach((id) => {
-      const el = document.getElementById(id);
-      if (el) observer.observe(el);
-    });
-    return () => observer.disconnect();
-  }, [introComplete]);
+  const activeStudy = activeSlug ? ALL_CASE_STUDIES.find((c) => c.slug === activeSlug) : null;
 
   return (
-    <>
-      <AnimatePresence mode="wait">
-        {!introComplete && (
-          <Preloader key="preloader" onComplete={() => setIntroComplete(true)} />
-        )}
-      </AnimatePresence>
+    <MotionConfig reducedMotion="user">
+      <div className="min-h-screen bg-[#F8F7F4] text-[#0E1015] flex flex-col">
+        <Navbar onNavigateHome={handleNavigateHome} isCaseStudy={Boolean(activeStudy)} />
 
-      {introComplete && (
-        <motion.div
-          key="main"
-          initial={{ opacity: 0 }}
-          animate={{ opacity: 1 }}
-          transition={{ duration: 0.55 }}
-          className="min-h-screen bg-[#FAFAFA] text-zinc-900 flex flex-col selection:bg-yellow selection:text-black relative"
-        >
-          {/* Global interactive neural canvas background */}
-          <NeuralCanvas />
-
-          {/* Fixed nav */}
-          <Navbar activeSection={activeSection} />
-
-          <main className="flex-1 relative z-10">
-            <Hero onExploreMap={() => handleNavigate('system-map')} />
-            <AiSystemMap activeSection={activeSection} onNavigate={handleNavigate} />
-            <AboutSection />
-            <ExperienceSection />
-            <ProjectsSection />
-            <RagSection />
-            <AgenticSection />
-            <CertificationsSection />
-            <TechStackSection />
-            <EducationSection />
-            <ContactSection />
-          </main>
-
-          <Footer />
-        </motion.div>
-      )}
-    </>
+        <main className="flex-1">
+          {activeStudy ? (
+            <CaseStudyPage
+              study={activeStudy}
+              onBack={() => handleNavigateHome('projects')}
+              onOpenStudy={handleOpenStudy}
+            />
+          ) : (
+            <>
+              <Hero onScrollTo={handleNavigateHome} />
+              <SelectedProjectsSection onOpenStudy={handleOpenStudy} />
+              <ExperienceSection onOpenStudy={handleOpenStudy} />
+              <ArchitectureShowcaseSection />
+              <ExpertiseSection />
+              <ContactSection />
+            </>
+          )}
+        </main>
+      </div>
+    </MotionConfig>
   );
 }
 

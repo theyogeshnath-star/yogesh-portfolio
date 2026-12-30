@@ -1,171 +1,178 @@
 {
   "categories": [
     {
-      "id": "agentic-frameworks",
-      "title": "Agentic AI Frameworks",
-      "badge": "Core Specialization",
+      "id": "agentic-llm-engineering",
+      "group": "core",
+      "title": "Agentic AI & LLM Engineering",
+      "badge": "Core Capability",
       "icon": "Bot",
       "skills": [
-        { "name": "LangGraph", "level": "Expert", "highlight": true },
-        { "name": "LangChain", "level": "Expert", "highlight": true },
-        { "name": "CrewAI", "level": "Proficient", "highlight": false },
-        { "name": "AutoGen Basics", "level": "Foundational", "highlight": false }
+        { "name": "Agent Orchestration", "level": "Production", "highlight": true },
+        { "name": "Supervisor-Worker Topologies", "level": "Production", "highlight": true },
+        { "name": "Tool Calling & Integration", "level": "Production", "highlight": true },
+        { "name": "Stateful Workflow Management", "level": "Production", "highlight": true },
+        { "name": "Human-in-the-Loop Execution", "level": "Production", "highlight": true },
+        { "name": "Structured LLM Outputs", "level": "Production", "highlight": true },
+        { "name": "Context Engineering", "level": "Production", "highlight": false },
+        { "name": "Prompt Engineering", "level": "Production", "highlight": false },
+        { "name": "ReAct & Planner-Executor Patterns", "level": "Applied", "highlight": false }
       ]
     },
     {
-      "id": "ai-architecture",
-      "title": "AI Architecture Patterns",
-      "badge": "Systems Design",
+      "id": "ai-safety-governance",
+      "group": "core",
+      "title": "AI Safety, Privacy & Governance",
+      "badge": "Enterprise Focus",
+      "icon": "ShieldCheck",
+      "skills": [
+        { "name": "PII / PHI Masking & Redaction", "level": "Production", "highlight": true },
+        { "name": "Legal & Compliance Guardrails", "level": "Production", "highlight": true },
+        { "name": "Audit Logging & Traceability", "level": "Production", "highlight": true },
+        { "name": "Sensitive Data Protection", "level": "Production", "highlight": false },
+        { "name": "Escalation Gateways", "level": "Production", "highlight": true },
+        { "name": "Controlled External AI Toggles", "level": "Production", "highlight": false }
+      ]
+    },
+    {
+      "id": "production-ai-reliability",
+      "group": "core",
+      "title": "Production AI Reliability",
+      "badge": "Systems Rigor",
       "icon": "Layers",
       "skills": [
-        { "name": "Multi-Agent Orchestration", "level": "Expert", "highlight": true },
-        { "name": "Supervisor-Worker Pattern", "level": "Expert", "highlight": true },
-        { "name": "ReAct Framework", "level": "Advanced", "highlight": true },
-        { "name": "Planner-Executor", "level": "Advanced", "highlight": false },
-        { "name": "Tool Calling", "level": "Expert", "highlight": true },
-        { "name": "Human-in-the-Loop (HITL)", "level": "Expert", "highlight": true }
+        { "name": "Deterministic Validation Gates", "level": "Production", "highlight": true },
+        { "name": "Schema Validation (Pydantic / JSON)", "level": "Production", "highlight": true },
+        { "name": "Error Handling & Recovery Loops", "level": "Production", "highlight": false },
+        { "name": "Response Grounding Checks", "level": "Production", "highlight": true },
+        { "name": "Workflow Debugging & Hardening", "level": "Production", "highlight": false },
+        { "name": "Deterministic Tax / Rounding Rules", "level": "Production", "highlight": false }
       ]
     },
     {
-      "id": "rag-nlp",
-      "title": "RAG & NLP Engineering",
-      "badge": "Context Grounding",
+      "id": "rag-retrieval-engineering",
+      "group": "core",
+      "title": "RAG & Retrieval Engineering",
+      "badge": "Knowledge Systems",
       "icon": "Database",
       "skills": [
-        { "name": "Retrieval-Augmented Generation (RAG)", "level": "Expert", "highlight": true },
-        { "name": "Semantic Search", "level": "Expert", "highlight": true },
-        { "name": "Vector Embeddings", "level": "Expert", "highlight": true },
-        { "name": "Text Chunking Strategies", "level": "Expert", "highlight": true },
-        { "name": "Contextual Retrieval", "level": "Advanced", "highlight": false },
-        { "name": "Document Processing & PDF Extraction", "level": "Advanced", "highlight": false }
+        { "name": "End-to-End Retrieval Pipelines", "level": "Production", "highlight": true },
+        { "name": "Semantic Search & Similarity", "level": "Production", "highlight": true },
+        { "name": "Document Ingestion & Chunking", "level": "Production", "highlight": true },
+        { "name": "Metadata Tagging & Provenance", "level": "Production", "highlight": false },
+        { "name": "Embedding Generation", "level": "Production", "highlight": true },
+        { "name": "Contextual Grounding", "level": "Production", "highlight": false },
+        { "name": "TF-IDF & Cosine Matching", "level": "Production", "highlight": false }
       ]
     },
     {
-      "id": "vector-databases",
-      "title": "Vector Databases",
-      "badge": "Indexing & Retrieval",
-      "icon": "HardDrive",
+      "id": "conversational-voice-ai",
+      "group": "core",
+      "title": "Conversational & Voice Interfaces",
+      "badge": "Multimodal UX",
+      "icon": "Mic",
       "skills": [
-        { "name": "ChromaDB", "level": "Expert", "highlight": true },
-        { "name": "FAISS", "level": "Advanced", "highlight": true },
-        { "name": "Pinecone", "level": "Proficient", "highlight": false }
+        { "name": "Multilingual Voice & Chat UI", "level": "Production", "highlight": true },
+        { "name": "English, Tamil & Tanglish Modes", "level": "Production", "highlight": true },
+        { "name": "Guided Quick-Action Workflows", "level": "Production", "highlight": false },
+        { "name": "Dictation & Live Voice Controls", "level": "Production", "highlight": false }
       ]
     },
     {
-      "id": "generative-ai-llms",
-      "title": "Generative AI & LLMs",
-      "badge": "Model Integration",
-      "icon": "Cpu",
+      "id": "ai-evaluation-quality",
+      "group": "core",
+      "title": "AI Evaluation & Quality Engineering",
+      "badge": "Verification",
+      "icon": "CheckCircle2",
       "skills": [
-        { "name": "GPT-4 / GPT-4o", "level": "Expert", "highlight": true },
-        { "name": "Claude", "level": "Advanced", "highlight": true },
-        { "name": "Gemini", "level": "Advanced", "highlight": false },
-        { "name": "Llama 3", "level": "Advanced", "highlight": false },
-        { "name": "Prompt Engineering", "level": "Expert", "highlight": true },
-        { "name": "LLM Integration", "level": "Expert", "highlight": true }
+        { "name": "RAG Retrieval Evaluation", "level": "Production", "highlight": true },
+        { "name": "Prompt Evaluation", "level": "Production", "highlight": true },
+        { "name": "API & Integration Testing", "level": "Production", "highlight": true },
+        { "name": "Cross-Device QA Validation", "level": "Production", "highlight": false },
+        { "name": "Latency & Logging Checks", "level": "Applied", "highlight": false },
+        { "name": "PyTest Suites", "level": "Production", "highlight": false },
+        { "name": "Postman API Testing", "level": "Production", "highlight": false }
       ]
     },
     {
-      "id": "machine-learning",
-      "title": "Machine Learning",
-      "badge": "Predictive & Similarity",
-      "icon": "TrendingUp",
-      "skills": [
-        { "name": "Scikit-learn", "level": "Advanced", "highlight": true },
-        { "name": "Classification", "level": "Advanced", "highlight": false },
-        { "name": "Recommendation Systems", "level": "Advanced", "highlight": true },
-        { "name": "Similarity Matching (Cosine)", "level": "Advanced", "highlight": true },
-        { "name": "TF-IDF Vectorization", "level": "Advanced", "highlight": false },
-        { "name": "Model Evaluation", "level": "Advanced", "highlight": false }
-      ]
-    },
-    {
-      "id": "python-libraries",
-      "title": "Python Libraries",
-      "badge": "Core Toolkit",
-      "icon": "Code",
-      "skills": [
-        { "name": "Pandas", "level": "Expert", "highlight": true },
-        { "name": "NumPy", "level": "Advanced", "highlight": false },
-        { "name": "Pydantic", "level": "Expert", "highlight": true },
-        { "name": "Requests", "level": "Advanced", "highlight": false },
-        { "name": "Sentence Transformers", "level": "Expert", "highlight": true }
-      ]
-    },
-    {
-      "id": "programming-languages",
-      "title": "Programming Languages",
-      "badge": "Syntax & Queries",
-      "icon": "Terminal",
-      "skills": [
-        { "name": "Python", "level": "Expert", "highlight": true },
-        { "name": "SQL", "level": "Advanced", "highlight": true },
-        { "name": "JavaScript Basics", "level": "Foundational", "highlight": false }
-      ]
-    },
-    {
-      "id": "backend-apis",
-      "title": "Backend & APIs",
-      "badge": "Services & Integration",
+      "id": "system-deployment-engineering",
+      "group": "core",
+      "title": "System & Deployment Engineering",
+      "badge": "Delivery",
       "icon": "Server",
       "skills": [
-        { "name": "FastAPI", "level": "Expert", "highlight": true },
-        { "name": "REST APIs", "level": "Expert", "highlight": true },
-        { "name": "JSON Contracts", "level": "Advanced", "highlight": false },
-        { "name": "Webhooks", "level": "Advanced", "highlight": false }
+        { "name": "REST & FastAPI Architecture", "level": "Production", "highlight": true },
+        { "name": "Commerce & Checkout Flow Design", "level": "Production", "highlight": true },
+        { "name": "Responsive Multi-Resolution Media", "level": "Production", "highlight": false },
+        { "name": "Containerized Service Delivery", "level": "Production", "highlight": true },
+        { "name": "Cloud Monitoring (CloudWatch)", "level": "Applied", "highlight": false },
+        { "name": "CI/CD Pipelines", "level": "Applied", "highlight": false }
       ]
     },
     {
-      "id": "databases",
-      "title": "Databases",
-      "badge": "Relational & Document",
-      "icon": "Database",
+      "id": "supporting-frameworks",
+      "group": "supporting",
+      "title": "AI Frameworks & Models",
+      "badge": "Supporting Stack",
+      "icon": "Cpu",
       "skills": [
-        { "name": "PostgreSQL", "level": "Advanced", "highlight": true },
-        { "name": "MySQL", "level": "Advanced", "highlight": false },
+        { "name": "LangGraph", "level": "Production", "highlight": false },
+        { "name": "LangChain", "level": "Production", "highlight": false },
+        { "name": "CrewAI", "level": "Proficient", "highlight": false },
+        { "name": "AutoGen Basics", "level": "Foundational", "highlight": false },
+        { "name": "GPT-4 / GPT-4o", "level": "Production", "highlight": false },
+        { "name": "Claude", "level": "Applied", "highlight": false },
+        { "name": "Gemini", "level": "Applied", "highlight": false },
+        { "name": "Llama 3", "level": "Applied", "highlight": false },
+        { "name": "Sentence Transformers", "level": "Production", "highlight": false },
+        { "name": "Hugging Face", "level": "Applied", "highlight": false }
+      ]
+    },
+    {
+      "id": "supporting-languages-data",
+      "group": "supporting",
+      "title": "Languages, Libraries & Databases",
+      "badge": "Supporting Stack",
+      "icon": "Code",
+      "skills": [
+        { "name": "Python", "level": "Production", "highlight": false },
+        { "name": "SQL", "level": "Production", "highlight": false },
+        { "name": "JavaScript Basics", "level": "Foundational", "highlight": false },
+        { "name": "Pandas", "level": "Production", "highlight": false },
+        { "name": "NumPy", "level": "Production", "highlight": false },
+        { "name": "Pydantic", "level": "Production", "highlight": false },
+        { "name": "Scikit-learn", "level": "Production", "highlight": false },
+        { "name": "Requests", "level": "Production", "highlight": false },
+        { "name": "ChromaDB", "level": "Production", "highlight": false },
+        { "name": "FAISS", "level": "Applied", "highlight": false },
+        { "name": "Pinecone", "level": "Proficient", "highlight": false },
+        { "name": "PostgreSQL", "level": "Production", "highlight": false },
+        { "name": "MySQL", "level": "Production", "highlight": false },
         { "name": "MongoDB", "level": "Proficient", "highlight": false }
       ]
     },
     {
-      "id": "cloud-devops",
-      "title": "Cloud & DevOps",
-      "badge": "Infrastructure & CI/CD",
+      "id": "supporting-cloud-tools",
+      "group": "supporting",
+      "title": "Backend, Cloud & Tools",
+      "badge": "Supporting Stack",
       "icon": "Cloud",
       "skills": [
-        { "name": "AWS EC2", "level": "Advanced", "highlight": true },
-        { "name": "AWS S3", "level": "Advanced", "highlight": true },
+        { "name": "FastAPI", "level": "Production", "highlight": false },
+        { "name": "REST APIs", "level": "Production", "highlight": false },
+        { "name": "JSON Contracts", "level": "Production", "highlight": false },
+        { "name": "Webhooks", "level": "Production", "highlight": false },
+        { "name": "AWS EC2", "level": "Production", "highlight": false },
+        { "name": "AWS S3", "level": "Production", "highlight": false },
         { "name": "AWS IAM", "level": "Proficient", "highlight": false },
         { "name": "AWS Lambda", "level": "Proficient", "highlight": false },
         { "name": "AWS CloudWatch", "level": "Proficient", "highlight": false },
-        { "name": "Docker", "level": "Advanced", "highlight": true },
-        { "name": "Git & GitHub", "level": "Expert", "highlight": true },
+        { "name": "Docker", "level": "Production", "highlight": false },
+        { "name": "Git & GitHub", "level": "Production", "highlight": false },
         { "name": "GitHub Actions", "level": "Proficient", "highlight": false },
-        { "name": "Jenkins", "level": "Proficient", "highlight": false }
-      ]
-    },
-    {
-      "id": "testing-evaluation",
-      "title": "Testing & Evaluation",
-      "badge": "Quality & Verification",
-      "icon": "CheckCircle2",
-      "skills": [
-        { "name": "RAG Evaluation", "level": "Advanced", "highlight": true },
-        { "name": "Prompt Evaluation", "level": "Advanced", "highlight": true },
-        { "name": "PyTest", "level": "Advanced", "highlight": true },
-        { "name": "API Testing", "level": "Advanced", "highlight": false },
-        { "name": "Postman", "level": "Advanced", "highlight": false }
-      ]
-    },
-    {
-      "id": "development-tools",
-      "title": "Development Tools",
-      "badge": "Workflow & OS",
-      "icon": "Terminal",
-      "skills": [
-        { "name": "VS Code", "level": "Expert", "highlight": false },
-        { "name": "Jupyter Notebook", "level": "Advanced", "highlight": true },
-        { "name": "Linux Environment", "level": "Advanced", "highlight": true },
-        { "name": "GitHub CLI & Git Workflows", "level": "Advanced", "highlight": false }
+        { "name": "Jenkins", "level": "Proficient", "highlight": false },
+        { "name": "VS Code", "level": "Production", "highlight": false },
+        { "name": "Jupyter Notebook", "level": "Production", "highlight": false },
+        { "name": "Linux", "level": "Production", "highlight": false }
       ]
     }
   ]

@@ -7,17 +7,12 @@ import educationData from '../data/education.json';
 interface CertRecord {
   id: string;
   name: string;
-  type?: string;
   issuer: string;
-  issueDate: string;
-  credentialId?: string;
-  verifyUrl?: string;
-  bullet?: string;
+  verifyUrl: string;
 }
 
 export const ExpertiseSection: React.FC = () => {
-  const certs = (certificationsData as CertRecord[]).filter((c) => c.type === 'certification');
-  const learning = (certificationsData as CertRecord[]).filter((c) => c.type === 'learning');
+  const certs = certificationsData as CertRecord[];
 
   return (
     <section id="expertise" className="py-24 bg-[#F8F7F4] border-t border-[#E2DFD7]">
@@ -105,39 +100,39 @@ export const ExpertiseSection: React.FC = () => {
           </div>
         </div>
 
-        {/* Certifications & Education */}
+        {/* Professional Certifications & Education */}
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-10">
-          <div className="lg:col-span-7">
-            <div className="flex items-center gap-2 text-xs font-mono uppercase tracking-[0.18em] text-[#D97706] font-semibold mb-5">
-              <Award className="w-4 h-4" />
-              <span>Certifications &amp; Applied Research</span>
+          <div id="certifications" className="lg:col-span-7 scroll-mt-24">
+            <div className="flex items-center justify-between gap-2 mb-5">
+              <div className="flex items-center gap-2 text-xs font-mono uppercase tracking-[0.18em] text-[#D97706] font-semibold">
+                <Award className="w-4 h-4" />
+                <span>Professional Certifications</span>
+              </div>
+              <span className="text-[11px] font-mono text-[#6B7280]">{certs.length} Verified</span>
             </div>
-            <div className="space-y-3">
-              {[...certs, ...learning].map((item) => (
+            <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
+              {certs.map((item) => (
                 <div
                   key={item.id}
-                  className="p-5 rounded-xl bg-white border border-[#E2DFD7] flex flex-col sm:flex-row sm:items-start justify-between gap-4"
+                  className="p-5 rounded-xl bg-white border border-[#E2DFD7] flex flex-col justify-between gap-3"
                 >
                   <div>
                     <div className="text-[10px] font-mono uppercase tracking-wider text-[#6B7280]">
-                      {item.issuer} · {item.issueDate}
+                      {item.issuer}
                     </div>
-                    <h3 className="text-sm font-bold text-[#0E1015] mt-1">{item.name}</h3>
-                    {item.bullet && (
-                      <p className="text-xs text-[#3D424D] mt-1.5 leading-relaxed">{item.bullet}</p>
-                    )}
+                    <h3 className="text-sm font-bold text-[#0E1015] mt-1 leading-snug">
+                      {item.name}
+                    </h3>
                   </div>
-                  {item.verifyUrl && item.verifyUrl !== 'https://github.com' && (
-                    <a
-                      href={item.verifyUrl}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="inline-flex items-center gap-1 text-[11px] font-mono text-[#0E1015] hover:text-[#D97706] shrink-0"
-                    >
-                      <span>Reference</span>
-                      <ArrowUpRight className="w-3 h-3" />
-                    </a>
-                  )}
+                  <a
+                    href={item.verifyUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="inline-flex items-center gap-1 text-[11px] font-mono text-[#0E1015] hover:text-[#D97706] transition-colors w-fit"
+                  >
+                    <span>Verify credential</span>
+                    <ArrowUpRight className="w-3 h-3" />
+                  </a>
                 </div>
               ))}
             </div>

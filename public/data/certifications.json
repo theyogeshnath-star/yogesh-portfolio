@@ -1,76 +1,62 @@
 [
   {
-    "id": "langchain-langgraph-agents",
-    "name": "Multi AI Agent Systems with crewAI & LangGraph",
-    "type": "certification",
-    "issuer": "DeepLearning.AI",
-    "issueDate": "2024",
-    "credentialId": "DLAI-AGNT-2024",
-    "verifyUrl": "https://www.deeplearning.ai",
-    "skills": ["LangGraph", "Multi-Agent Systems", "Supervisor Pattern", "Tool Calling"],
-    "bullet": "Built autonomous supervisor-worker LangGraph pipelines with tool-calling and typed state contracts."
+    "id": "ibm-rag-and-agentic-ai",
+    "name": "IBM RAG and Agentic AI",
+    "issuer": "IBM",
+    "verifyUrl": "https://www.coursera.org/account/accomplishments/specialization/S45VC4M37ZZW"
   },
   {
-    "id": "deeplearning-rag-applications",
-    "name": "Building Applications with Vector Databases & RAG",
-    "type": "certification",
-    "issuer": "DeepLearning.AI / Chroma",
-    "issueDate": "2024",
-    "credentialId": "DLAI-RAG-2024",
-    "verifyUrl": "https://www.deeplearning.ai",
-    "skills": ["RAG", "ChromaDB", "Vector Embeddings", "Contextual Retrieval"],
-    "bullet": "End-to-end RAG pipelines: semantic chunking, ChromaDB vector search, and hallucination-reduction evaluation."
+    "id": "ibm-agentic-ai-langgraph-crewai-autogen-beeai",
+    "name": "Agentic AI with LangGraph, CrewAI, AutoGen and BeeAI",
+    "issuer": "IBM",
+    "verifyUrl": "https://www.coursera.org/account/accomplishments/records/790FOAOT8QEL"
   },
   {
-    "id": "generative-ai-large-language-models",
-    "name": "Generative AI with Large Language Models",
-    "type": "certification",
-    "issuer": "DeepLearning.AI & AWS",
-    "issueDate": "2023",
-    "credentialId": "AWS-DLAI-GENAI-2023",
-    "verifyUrl": "https://www.coursera.org",
-    "skills": ["LLM Architecture", "Prompt Engineering", "Fine-Tuning", "RLHF"],
-    "bullet": "Transformer internals, chain-of-thought prompting, fine-tuning, and BLEU/ROUGE/LLM-as-judge evaluation."
+    "id": "ibm-agentic-ai-langchain-langgraph",
+    "name": "Agentic AI with LangChain and LangGraph",
+    "issuer": "IBM",
+    "verifyUrl": "https://www.coursera.org/account/accomplishments/records/7KRIZRWC79B9"
   },
   {
-    "id": "aws-cloud-practitioner",
-    "name": "AWS Certified Cloud Infrastructure for AI",
-    "type": "certification",
-    "issuer": "Amazon Web Services",
-    "issueDate": "2023",
-    "credentialId": "AWS-CLD-AI-2023",
-    "verifyUrl": "https://aws.amazon.com/verification",
-    "skills": ["AWS EC2", "AWS S3", "IAM", "Lambda", "CloudWatch"],
-    "bullet": "Containerised FastAPI microservices on EC2, IAM least-privilege scoping, and CloudWatch log alarms."
+    "id": "ibm-fundamentals-building-ai-agents",
+    "name": "Fundamentals of Building AI Agents",
+    "issuer": "IBM",
+    "verifyUrl": "https://www.coursera.org/account/accomplishments/records/SPCF09F1SQMO"
   },
   {
-    "id": "learning-agentic-state-machines",
-    "name": "Autonomous Agentic Architectures: ReAct, Supervisor-Worker & Plan-and-Solve",
-    "type": "learning",
-    "issuer": "AI Systems Research & Continuous Learning",
-    "issueDate": "2024 – Present",
-    "verifyUrl": "https://arxiv.org/abs/2210.03629",
-    "skills": ["ReAct", "Supervisor-Worker", "Planner-Executor", "Agent Orchestration"],
-    "bullet": "Comparative analysis of ReAct vs Planner-Executor topologies; looping reduction and typed shared-state contracts."
+    "id": "ibm-build-multimodal-genai",
+    "name": "Build Multimodal Generative AI Applications",
+    "issuer": "IBM",
+    "verifyUrl": "https://www.coursera.org/account/accomplishments/records/3FGDARRT0XPH"
   },
   {
-    "id": "learning-contextual-grounding",
-    "name": "Contextual Grounding & Compliance Guardrails for Healthcare & FinTech LLMs",
-    "type": "learning",
-    "issuer": "Domain AI Practice Research",
-    "issueDate": "2024 – Present",
-    "verifyUrl": "https://github.com",
-    "skills": ["Compliance Guardrails", "Healthcare AI", "Wealth AI", "Audit Logging"],
-    "bullet": "HIPAA/SEBI-aligned escalation protocols, zero-hallucination boundaries, and full LLM audit-trail logging."
+    "id": "ibm-vector-databases-rag-intro",
+    "name": "Vector Databases for RAG: An Introduction",
+    "issuer": "IBM",
+    "verifyUrl": "https://www.coursera.org/account/accomplishments/records/MOB9VLSUDF9W"
   },
   {
-    "id": "learning-vector-embeddings-benchmarking",
-    "name": "Vector Quantization, High-Dimensional Embeddings & Similarity Benchmarking",
-    "type": "learning",
-    "issuer": "Information Retrieval Study Group",
-    "issueDate": "2023 – 2024",
-    "verifyUrl": "https://huggingface.co",
-    "skills": ["Sentence Transformers", "Vector Indexing", "HNSW", "Cosine vs Inner Product"],
-    "bullet": "Benchmarked all-MiniLM, bge-large, e5 models across latency, recall, and HNSW index parameters in ChromaDB/FAISS."
+    "id": "ibm-build-rag-applications",
+    "name": "Build RAG Applications: Get Started",
+    "issuer": "IBM",
+    "verifyUrl": "https://www.coursera.org/account/accomplishments/records/RITFRI2F2OL9"
+  },
+  {
+    "id": "ibm-develop-genai-applications",
+    "name": "Develop Generative AI Applications: Get Started",
+    "issuer": "IBM",
+    "verifyUrl": "https://www.coursera.org/account/accomplishments/records/DVDOJPWJLNR2"
+  },
+  {
+    "id": "anthropic-claude-101",
+    "name": "Claude 101",
+    "issuer": "Anthropic",
+    "verifyUrl": "https://verify.skilljar.com/c/k8ewdxp5v9nq"
+  },
+  {
+    "id": "hcl-guvi-python-programming",
+    "name": "Introduction to Programming Using Python",
+    "issuer": "HCL GUVI",
+    "verifyUrl": "https://www.guvi.in/share-certificate/7t192gS27b98P223Hl"
   }
 ]

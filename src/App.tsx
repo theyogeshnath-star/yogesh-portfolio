@@ -2,12 +2,16 @@ import { useEffect, useState } from 'react';
 import { MotionConfig } from 'framer-motion';
 import { Navbar } from './components/Navbar';
 import { Hero } from './components/Hero';
-import { SelectedProjectsSection } from './components/SelectedProjectsSection';
-import { ExperienceSection } from './components/ExperienceSection';
 import { ArchitectureShowcaseSection } from './components/ArchitectureShowcaseSection';
+import { SelectedProjectsSection } from './components/SelectedProjectsSection';
+import { CommandCentreSection } from './components/CommandCentreSection';
+import { ExperienceSection } from './components/ExperienceSection';
 import { ExpertiseSection } from './components/ExpertiseSection';
 import { ContactSection } from './components/ContactSection';
 import { CaseStudyPage } from './components/CaseStudyPage';
+import { SmoothScrollProvider } from './components/SmoothScrollProvider';
+import { ScrollProgress } from './components/ScrollProgress';
+import { KineticBand } from './components/KineticBand';
 import { ALL_CASE_STUDIES } from './data/caseStudies';
 
 function getSlugFromHash(): string | null {
@@ -60,28 +64,42 @@ export function App() {
 
   return (
     <MotionConfig reducedMotion="user">
-      <div className="min-h-screen bg-[#F8F7F4] text-[#0E1015] flex flex-col">
-        <Navbar onNavigateHome={handleNavigateHome} isCaseStudy={Boolean(activeStudy)} />
+      <SmoothScrollProvider>
+        <div className="min-h-screen bg-[#F7F6F2] text-[#141518] flex flex-col">
+          <Navbar onNavigateHome={handleNavigateHome} isCaseStudy={Boolean(activeStudy)} />
+          <ScrollProgress onNavigate={handleNavigateHome} visible={!activeStudy} />
 
-        <main className="flex-1">
-          {activeStudy ? (
-            <CaseStudyPage
-              study={activeStudy}
-              onBack={() => handleNavigateHome('projects')}
-              onOpenStudy={handleOpenStudy}
-            />
-          ) : (
-            <>
-              <Hero onScrollTo={handleNavigateHome} />
-              <SelectedProjectsSection onOpenStudy={handleOpenStudy} />
-              <ExperienceSection onOpenStudy={handleOpenStudy} />
-              <ArchitectureShowcaseSection />
-              <ExpertiseSection />
-              <ContactSection />
-            </>
-          )}
-        </main>
-      </div>
+          <main className="flex-1">
+            {activeStudy ? (
+              <CaseStudyPage
+                study={activeStudy}
+                onBack={() => handleNavigateHome('projects')}
+                onOpenStudy={handleOpenStudy}
+              />
+            ) : (
+              <>
+                <Hero onScrollTo={handleNavigateHome} />
+                <ArchitectureShowcaseSection />
+                <KineticBand
+                  primaryText="BEYOND THE CODE."
+                  outlineText="AGENTIC AI · RAG · SYSTEMS"
+                  theme="ivory"
+                />
+                <SelectedProjectsSection onOpenStudy={handleOpenStudy} />
+                <KineticBand
+                  primaryText="ENGINEERED FOR REALITY."
+                  outlineText="OBSERVABILITY · GUARDRAILS · SCALE"
+                  theme="charcoal"
+                />
+                <CommandCentreSection />
+                <ExperienceSection onOpenStudy={handleOpenStudy} />
+                <ExpertiseSection />
+                <ContactSection />
+              </>
+            )}
+          </main>
+        </div>
+      </SmoothScrollProvider>
     </MotionConfig>
   );
 }
